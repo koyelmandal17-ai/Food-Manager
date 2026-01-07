@@ -1,0 +1,5 @@
+{
+  "name": "Smart Food Manager",
+  "description": "An AI-powered assistant for managing your kitchen, suggesting recipes from leftovers, and personalized meal planning based on your habits.",
+  "requestFramePermissions": []
+}
